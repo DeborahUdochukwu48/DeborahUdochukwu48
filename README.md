@@ -1,6 +1,6 @@
 # Amajuoyi Udochukwu Deborah
 
-**Strategic Product Designer.** I design products people can trust: clear, safe experiences built on strong systems and sharp product strategy.
+**Strategic Product Designer.** I design products that move the business forward, helping teams spot market opportunities, shape strategies that win and build solutions that scale, while keeping every experience clear and safe for the people who use it.
 
 I work where design, strategy and business meet. I frame the problem before the screens, align product, engineering and business on what matters, and prototype early in Figma or with AI tools. And when the right tool doesn't exist, I build it myself. Portfolio: [amajuoyideborah.com](https://amajuoyideborah.com)
 
