@@ -6,7 +6,7 @@ I work where design, strategy and business meet. I frame the problem before the 
 
 ## Now
 
-**CARIAD (Volkswagen Group): Principal Product Designer** (September 2025 to present)
+**CARIAD (Volkswagen Group): Senior Strategic Product Designer** (September 2025 to present)
 
 - Lead experience strategy for the Vehicle Activation Service, designing enrollment and onboarding flows for primary and guest users that meet legal compliance and EU accessibility standards.
 - Design the connected vehicle experiences for Volkswagen, Škoda, SEAT and CUPRA, from problem framing to launch.
