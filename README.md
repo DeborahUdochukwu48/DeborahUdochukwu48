@@ -37,7 +37,7 @@ I work where design, strategy and business meet. I frame the problem before the 
 
 - [EvalSpree](https://evalspree.com): AI evals for product teams.
 - [Apple Notes Transcriber](https://github.com/DeborahUdochukwu48/apple-notes-transcribe): a Swift command line tool that transcribes existing audio into Apple Notes.
-- [Portfolio site](https://amajuoyideborah.com): my portfolio, designed and built by me with Cursor.
+- [Portfolio site](https://amajuoyideborah.com): my portfolio, designed and built by me.
 
 ## Writing
 
